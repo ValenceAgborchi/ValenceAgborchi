@@ -49,13 +49,14 @@ class Developer:
             "Problem Solving"
         ]
 
-        self.currently_learning = [
-            "FastAPI",
-            "PostgreSQL",
-            "Backend Architecture"
+        self.hobbies = [
+            "Guitar",
+            "Reading",
+            "Fitness",
+            "Meditation"
         ]
 
-        self.goal = "Become a better engineer every day"
+        self.goal = "Become 1% better every day"
 
     def motto(self):
         return "Build. Break. Learn. Repeat."
