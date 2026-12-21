@@ -1,7 +1,7 @@
 # 👋 Hey, I'm Valence!
 
 <p align="center">
-  <img src="assets/profile-banner.png" alt="Custom Profile Banner" width="100%" />
+  <img src="assets/profile-banner.png" alt="Valence Banner" width="100%" />
 </p>
 
 <h3 align="center">
