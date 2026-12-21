@@ -36,7 +36,8 @@ class Valence:
     def __init__(self):
 
         self.experience = [
-            "Software Engineer Intern @ Scotiabank"
+            "Software Engineer Intern @ Scotiabank",
+            "Research Assistant @ Laurier"
         ]
 
         self.interests = [
