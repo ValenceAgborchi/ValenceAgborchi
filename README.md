@@ -31,12 +31,9 @@ I focus on building reliable software, developing backend systems, and solving p
 ## 🐍 A Little Bit About Me 
 
 ```python
-class Developer:
+class Valence:
 
     def __init__(self):
-        self.name = "[Your Name]"
-        self.university = "Wilfrid Laurier University"
-        self.degree = "Computer Science"
 
         self.experience = [
             "Software Engineering Intern @ Scotiabank"
@@ -56,13 +53,13 @@ class Developer:
             "Meditation"
         ]
 
-        self.goal = "Become 1% better every day"
+        self.goal = "Self Mastery"
 
     def motto(self):
         return "Build. Break. Learn. Repeat."
 
 
-me = Developer()
+me = Valence()
 ```
 
 ---
