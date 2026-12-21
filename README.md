@@ -21,15 +21,9 @@
 
 ## 👨🏽‍💻 About Me
 
-I'm a Computer Science student at **Wilfrid Laurier University** with hands-on experience in software engineering and application development.
+I'm a Computer Science student at Wilfrid Laurier University with professional experience in software engineering and full-stack application development.
 
-
-I'm particularly interested in backend engineering, building scalable applications, understanding how systems work, and continuously expanding my technical skill set.
-
-- 🎓 Studying Computer Science at Wilfrid Laurier University
-- 💼 Previous Software Engineering Intern at Scotiabank
-- 🐍 Working with Python and backend development
-- 🌐 Exploring full-stack software engineering
+I focus on building reliable software, developing backend systems, and solving practical engineering problems.
 
 
 ---
@@ -49,8 +43,8 @@ class Developer:
         ]
 
         self.interests = [
-            "Backend Development",
             "Software Engineering",
+            "Backend Development",
             "Full-Stack Development",
             "Problem Solving"
         ]
@@ -60,6 +54,8 @@ class Developer:
             "PostgreSQL",
             "Backend Architecture"
         ]
+
+        self.goal = "Become a better engineer every day"
 
     def motto(self):
         return "Build. Break. Learn. Repeat."
