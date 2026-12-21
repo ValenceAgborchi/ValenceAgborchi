@@ -9,9 +9,6 @@
 </h3>
 
 <p align="center">
-  <a href="[YOUR PORTFOLIO URL]">
-    <img src="https://img.shields.io/badge/Portfolio-0077B5?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
   <a href="(https://www.linkedin.com/in/valenceagborchi)">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -24,17 +21,16 @@
 
 ## 👨🏽‍💻 About Me
 
-I'm a Computer Science student at **Wilfrid Laurier University** with hands-on experience in software engineering, application development, and Python programming.
+I'm a Computer Science student at **Wilfrid Laurier University** with hands-on experience in software engineering and application development.
 
-I've had the opportunity to work as a **Software Engineering Intern at Scotiabank**, where I gained experience contributing to full-stack software development using technologies like React and FastAPI.
 
 I'm particularly interested in backend engineering, building scalable applications, understanding how systems work, and continuously expanding my technical skill set.
 
 - 🎓 Studying Computer Science at Wilfrid Laurier University
-- 💼 Former Software Engineering Intern at Scotiabank
+- 💼 Previous Software Engineering Intern at Scotiabank
 - 🐍 Working with Python and backend development
 - 🌐 Exploring full-stack software engineering
-- 📚 Currently strengthening my knowledge of FastAPI, PostgreSQL, and software development fundamentals.
+
 
 ---
 
