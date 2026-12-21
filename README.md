@@ -103,6 +103,4 @@ me = Valence()
 
 ---
 
-<p align="center">
-  <i>Always building, always learning. 🚀</i>
-</p>
+
